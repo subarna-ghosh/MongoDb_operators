@@ -1,0 +1,860 @@
+{
+  "info": {
+    "_postman_id": "26639140-0d2e-47ab-a8c1-16fc2d164f4e",
+    "name": "mongoDb_practice_40_problems",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "50567483",
+    "_collection_link": "https://go.postman.co/collection/50567483-26639140-0d2e-47ab-a8c1-16fc2d164f4e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "match1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/match1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "match1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "create",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3003/aggregate/create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "match2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/match2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "match2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "match3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/match3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "match3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "match4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/match4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "match4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "match5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/match5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "match5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group6",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "group7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/group7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "group7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sort1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/sort1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "sort1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sort2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/sort2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "sort2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sort3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/sort3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "sort3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sort4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/sort4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "sort4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "limit1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/limit1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "limit1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "limit2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/limit2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "limit2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "limit3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/limit3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "limit3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "skip1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/skip1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "skip1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "skip2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/skip2?page=2&limit=10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "skip2"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "2"
+            },
+            {
+              "key": "limit",
+              "value": "10"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "skip3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/skip3?page=3&limit=20",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "skip3"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "3"
+            },
+            {
+              "key": "limit",
+              "value": "20"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addFields1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/addFields1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "addFields1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addFields2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/addFields2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "addFields2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addFields3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/addFields3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "addFields3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "addFields4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/addFields4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "addFields4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sample1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/sample1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "sample1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "sample2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/sample2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "sample2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "mixed1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/mixed1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "mixed1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "mixed2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/mixed2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "mixed2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus5",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus5"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus6",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus8",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus8",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus8"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus9",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus9",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus9"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "bonus10",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3003/aggregate/bonus10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3003",
+          "path": [
+            "aggregate",
+            "bonus10"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
